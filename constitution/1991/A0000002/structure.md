@@ -1,5 +1,5 @@
 中華民國憲法增修條文
-中華民國83年8月1日公布（全文修正）
+中華民國86年7月21日公布（全文修正）
 
 - 前言: preamble.md
 - 第 1 條: article/1.md
@@ -12,3 +12,4 @@
 - 第 8 條: article/8.md
 - 第 9 條: article/9.md
 - 第 10 條: article/10.md
+- 第 11 條: article/11.md
