@@ -1,5 +1,5 @@
 關稅法
-中華民國57年7月17日公布（修正）
+中華民國60年8月24日公布（修正）
 
 # 第一章 總則
 - 第 1 條: article/1.md
@@ -35,6 +35,7 @@
 ## 第一節 免稅
 - 第 26 條: article/26.md
 - 第 27 條: article/27.md
+- 第 27-1 條: article/27-1.md
 - 第 28 條: article/28.md
 - 第 29 條: article/29.md
 - 第 30 條: article/30.md
@@ -44,6 +45,7 @@
 ## 第二節 緩繳及保稅
 - 第 34 條: article/34.md
 - 第 35 條: article/35.md
+- 第 35-1 條: article/35-1.md
 ## 第三節 退稅
 - 第 36 條: article/36.md
 - 第 37 條: article/37.md
@@ -59,6 +61,7 @@
 # 第五章 平衡稅
 - 第 46 條: article/46.md
 - 第 47 條: article/47.md
+- 第 47-1 條: article/47-1.md
 # 第六章 罰則
 - 第 48 條: article/48.md
 - 第 49 條: article/49.md
