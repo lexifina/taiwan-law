@@ -1,8 +1,9 @@
 稅捐稽徵法
-中華民國82年7月16日公布（修正）
+中華民國85年7月30日公布（修正）
 
 # 第一章 總則
 - 第 1 條: article/1.md
+- 第 1-1 條: article/1-1.md
 - 第 2 條: article/2.md
 - 第 3 條: article/3.md
 - 第 4 條: article/4.md
@@ -65,6 +66,7 @@
 - 第 48 條: article/48.md
 - 第 48-1 條: article/48-1.md
 - 第 48-2 條: article/48-2.md
+- 第 48-3 條: article/48-3.md
 # 第七章 附則
 - 第 49 條: article/49.md
 - 第 50 條: article/50.md
