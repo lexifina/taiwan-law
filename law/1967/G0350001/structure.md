@@ -1,5 +1,5 @@
 關稅法
-中華民國60年8月24日公布（修正）
+中華民國63年7月27日公布（修正）
 
 # 第一章 總則
 - 第 1 條: article/1.md
@@ -9,6 +9,8 @@
 # 第二章 稽徵程序
 ## 第一節 報關與查驗
 - 第 5 條: article/5.md
+- 第 5-1 條: article/5-1.md
+- 第 5-2 條: article/5-2.md
 - 第 6 條: article/6.md
 - 第 7 條: article/7.md
 - 第 8 條: article/8.md
@@ -65,6 +67,7 @@
 # 第六章 罰則
 - 第 48 條: article/48.md
 - 第 49 條: article/49.md
+- 第 49-1 條: article/49-1.md
 - 第 50 條: article/50.md
 - 第 51 條: article/51.md
 - 第 52 條: article/52.md
