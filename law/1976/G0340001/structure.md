@@ -1,5 +1,5 @@
 稅捐稽徵法
-中華民國68年8月6日公布（修正）
+中華民國79年1月24日公布（修正）
 
 # 第一章 總則
 - 第 1 條: article/1.md
@@ -13,6 +13,7 @@
 - 第 9 條: article/9.md
 - 第 10 條: article/10.md
 - 第 11 條: article/11.md
+- 第 11-1 條: article/11-1.md
 # 第二章 納稅義務
 - 第 12 條: article/12.md
 - 第 13 條: article/13.md
@@ -46,6 +47,7 @@
 - 第 34 條: article/34.md
 # 第四章 行政救濟
 - 第 35 條: article/35.md
+- 第 35-1 條: article/35-1.md
 - 第 36 條: article/36.md
 - 第 37 條: article/37.md
 - 第 38 條: article/38.md
@@ -65,4 +67,5 @@
 # 第七章 附則
 - 第 49 條: article/49.md
 - 第 50 條: article/50.md
+- 第 50-1 條: article/50-1.md
 - 第 51 條: article/51.md
