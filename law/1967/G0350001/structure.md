@@ -1,14 +1,16 @@
 關稅法
-中華民國80年7月22日公布（修正）
+中華民國86年5月7日公布（修正）
 
 # 第一章 總則
 - 第 1 條: article/1.md
 - 第 2 條: article/2.md
 - 第 3 條: article/3.md
+- 第 3-1 條: article/3-1.md
 - 第 4 條: article/4.md
 - 第 4-1 條: article/4-1.md
 - 第 4-2 條: article/4-2.md
 - 第 4-3 條: article/4-3.md
+- 第 4-4 條: article/4-4.md
 # 第二章 稽徵程序
 ## 第一節 報關與查驗
 - 第 5 條: article/5.md
@@ -21,6 +23,7 @@
 - 第 9 條: article/9.md
 - 第 10 條: article/10.md
 - 第 11 條: article/11.md
+- 第 11-1 條: article/11-1.md
 ## 第二節 完稅價格
 - 第 12 條: article/12.md
 - 第 12-1 條: article/12-1.md
@@ -81,6 +84,7 @@
 - 第 46-2 條: article/46-2.md
 - 第 47 條: article/47.md
 - 第 47-1 條: article/47-1.md
+- 第 47-2 條: article/47-2.md
 # 第六章 罰則
 - 第 48 條: article/48.md
 - 第 49 條: article/49.md
