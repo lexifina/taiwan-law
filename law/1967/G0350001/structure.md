@@ -1,5 +1,5 @@
 關稅法
-中華民國75年1月30日公布（修正）
+中華民國75年6月29日公布（修正）
 
 # 第一章 總則
 - 第 1 條: article/1.md
@@ -21,6 +21,12 @@
 - 第 11 條: article/11.md
 ## 第二節 完稅價格
 - 第 12 條: article/12.md
+- 第 12-1 條: article/12-1.md
+- 第 12-2 條: article/12-2.md
+- 第 12-3 條: article/12-3.md
+- 第 12-4 條: article/12-4.md
+- 第 12-5 條: article/12-5.md
+- 第 12-6 條: article/12-6.md
 - 第 13 條: article/13.md
 - 第 14 條: article/14.md
 - 第 15 條: article/15.md
