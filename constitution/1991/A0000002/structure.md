@@ -1,5 +1,5 @@
 中華民國憲法增修條文
-修正日期：民國 94 年 06 月 10 日
+中華民國80年5月1日公布（制定）
 
 - 前言: preamble.md
 - 第 1 條: article/1.md
@@ -12,5 +12,3 @@
 - 第 8 條: article/8.md
 - 第 9 條: article/9.md
 - 第 10 條: article/10.md
-- 第 11 條: article/11.md
-- 第 12 條: article/12.md
