@@ -1,11 +1,13 @@
 關稅法
-中華民國68年7月18日公布（修正）
+中華民國69年2月6日公布（修正）
 
 # 第一章 總則
 - 第 1 條: article/1.md
 - 第 2 條: article/2.md
 - 第 3 條: article/3.md
 - 第 4 條: article/4.md
+- 第 4-1 條: article/4-1.md
+- 第 4-2 條: article/4-2.md
 # 第二章 稽徵程序
 ## 第一節 報關與查驗
 - 第 5 條: article/5.md
@@ -28,11 +30,12 @@
 - 第 19 條: article/19.md
 - 第 20 條: article/20.md
 - 第 21 條: article/21.md
-## 第三節 納稅期限暨異議與評定
+## 第三節 納稅期限與行政救濟
 - 第 22 條: article/22.md
 - 第 23 條: article/23.md
 - 第 24 條: article/24.md
 - 第 25 條: article/25.md
+- 第 25-1 條: article/25-1.md
 # 第三章 稅款之優待
 ## 第一節 免稅
 - 第 26 條: article/26.md
