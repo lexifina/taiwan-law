@@ -1,5 +1,5 @@
 關稅法
-中華民國69年8月30日公布（修正）
+中華民國72年5月6日公布（修正）
 
 # 第一章 總則
 - 第 1 條: article/1.md
@@ -54,6 +54,7 @@
 - 第 35-1 條: article/35-1.md
 ## 第三節 退稅
 - 第 36 條: article/36.md
+- 第 36-1 條: article/36-1.md
 - 第 37 條: article/37.md
 - 第 38 條: article/38.md
 - 第 39 條: article/39.md
@@ -64,8 +65,10 @@
 - 第 44 條: article/44.md
 # 第四章 違禁品
 - 第 45 條: article/45.md
-# 第五章 平衡稅
+# 第五章 特別關稅
 - 第 46 條: article/46.md
+- 第 46-1 條: article/46-1.md
+- 第 46-2 條: article/46-2.md
 - 第 47 條: article/47.md
 - 第 47-1 條: article/47-1.md
 # 第六章 罰則
