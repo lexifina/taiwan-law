@@ -1,10 +1,11 @@
 遺產及贈與稅法
-中華民國82年7月30日公布（修正）
+中華民國84年1月13日公布（修正）
 
 # 第一章 總則
 - 第 1 條: article/1.md
 - 第 2 條: article/2.md
 - 第 3 條: article/3.md
+- 第 3-1 條: article/3-1.md
 - 第 4 條: article/4.md
 - 第 5 條: article/5.md
 - 第 6 條: article/6.md
@@ -14,6 +15,7 @@
 - 第 10 條: article/10.md
 - 第 11 條: article/11.md
 - 第 12 條: article/12.md
+- 第 12-1 條: article/12-1.md
 # 第二章 遺產稅之計算
 - 第 13 條: article/13.md
 - 第 14 條: article/14.md
@@ -49,6 +51,7 @@
 - 第 39 條: article/39.md
 - 第 40 條: article/40.md
 - 第 41 條: article/41.md
+- 第 41-1 條: article/41-1.md
 - 第 42 條: article/42.md
 # 第五章 獎懲
 - 第 43 條: article/43.md
