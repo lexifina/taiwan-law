@@ -1,5 +1,5 @@
 關稅法
-中華民國56年8月8日公布（制定）
+中華民國57年7月17日公布（修正）
 
 # 第一章 總則
 - 第 1 條: article/1.md
@@ -68,7 +68,8 @@
 - 第 53 條: article/53.md
 - 第 54 條: article/54.md
 - 第 55 條: article/55.md
-# 第七章 附則
 - 第 56 條: article/56.md
+# 第七章 附則
 - 第 57 條: article/57.md
 - 第 58 條: article/58.md
+- 第 59 條: article/59.md
