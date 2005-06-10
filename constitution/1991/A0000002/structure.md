@@ -1,5 +1,5 @@
 中華民國憲法增修條文
-中華民國89年4月25日公布（修正）
+中華民國94年6月10日公布（修正）
 
 - 前言: preamble.md
 - 第 1 條: article/1.md
@@ -13,3 +13,4 @@
 - 第 9 條: article/9.md
 - 第 10 條: article/10.md
 - 第 11 條: article/11.md
+- 第 12 條: article/12.md
