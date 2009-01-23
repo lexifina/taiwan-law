@@ -1,5 +1,5 @@
 遺產及贈與稅法
-中華民國93年6月2日公布（修正）
+中華民國98年1月21日公布（修正）
 
 # 第一章 總則
 - 第 1 條: article/1.md
@@ -28,6 +28,7 @@
 - 第 16 條: article/16.md
 - 第 16-1 條: article/16-1.md
 - 第 17 條: article/17.md
+- 第 17-1 條: article/17-1.md
 - 第 18 條: article/18.md
 # 第三章 贈與稅之計算
 - 第 19 條: article/19.md
@@ -79,4 +80,5 @@
 - 第 56 條: article/56.md
 - 第 57 條: article/57.md
 - 第 58 條: article/58.md
+- 第 58-1 條: article/58-1.md
 - 第 59 條: article/59.md
