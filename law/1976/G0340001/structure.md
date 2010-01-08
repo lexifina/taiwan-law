@@ -1,5 +1,5 @@
 稅捐稽徵法
-中華民國98年5月27日公布（修正）
+中華民國99年1月6日公布（修正）
 
 # 第一章 總則
 - 第 1 條: article/1.md
@@ -16,6 +16,12 @@
 - 第 11 條: article/11.md
 - 第 11-1 條: article/11-1.md
 - 第 11-2 條: article/11-2.md
+# 第一章之一 納稅義務人權利之保護
+- 第 11-3 條: article/11-3.md
+- 第 11-4 條: article/11-4.md
+- 第 11-5 條: article/11-5.md
+- 第 11-6 條: article/11-6.md
+- 第 11-7 條: article/11-7.md
 # 第二章 納稅義務
 - 第 12 條: article/12.md
 - 第 12-1 條: article/12-1.md
@@ -36,6 +42,7 @@
 - 第 23 條: article/23.md
 - 第 24 條: article/24.md
 - 第 25 條: article/25.md
+- 第 25-1 條: article/25-1.md
 ## 第四節 緩繳
 - 第 26 條: article/26.md
 - 第 27 條: article/27.md
