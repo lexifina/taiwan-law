@@ -1,5 +1,5 @@
 關稅法
-中華民國97年6月4日公布（修正）
+中華民國99年5月12日公布（修正）
 
 # 第一章 總則
 - 第 1 條: article/1.md
@@ -41,6 +41,7 @@
 - 第 34 條: article/34.md
 - 第 35 條: article/35.md
 - 第 36 條: article/36.md
+- 第 36-1 條: article/36-1.md
 - 第 37 條: article/37.md
 - 第 38 條: article/38.md
 - 第 39 條: article/39.md
