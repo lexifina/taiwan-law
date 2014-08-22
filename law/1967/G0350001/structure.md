@@ -1,5 +1,5 @@
 關稅法
-中華民國102年5月29日公布（修正）
+中華民國103年8月20日公布（修正）
 
 # 第一章 總則
 - 第 1 條: article/1.md
@@ -25,6 +25,7 @@
 - 第 18 條: article/18.md
 - 第 19 條: article/19.md
 - 第 20 條: article/20.md
+- 第 20-1 條: article/20-1.md
 - 第 21 條: article/21.md
 - 第 22 條: article/22.md
 - 第 23 條: article/23.md
@@ -33,6 +34,7 @@
 - 第 26 條: article/26.md
 - 第 27 條: article/27.md
 - 第 28 條: article/28.md
+- 第 28-1 條: article/28-1.md
 ## 第二節 完稅價格
 - 第 29 條: article/29.md
 - 第 30 條: article/30.md
@@ -97,10 +99,12 @@
 - 第 81 條: article/81.md
 - 第 82 條: article/82.md
 - 第 83 條: article/83.md
+- 第 83-1 條: article/83-1.md
 - 第 84 條: article/84.md
 - 第 85 條: article/85.md
 - 第 86 條: article/86.md
 - 第 87 條: article/87.md
+- 第 87-1 條: article/87-1.md
 - 第 88 條: article/88.md
 - 第 89 條: article/89.md
 - 第 90 條: article/90.md
