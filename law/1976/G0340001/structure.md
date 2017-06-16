@@ -1,5 +1,5 @@
 稅捐稽徵法
-中華民國106年1月18日公布（修正）
+中華民國106年6月14日公布（修正）
 
 # 第一章 總則
 - 第 1 條: article/1.md
@@ -8,6 +8,7 @@
 - 第 3 條: article/3.md
 - 第 4 條: article/4.md
 - 第 5 條: article/5.md
+- 第 5-1 條: article/5-1.md
 - 第 6 條: article/6.md
 - 第 7 條: article/7.md
 - 第 8 條: article/8.md
@@ -71,6 +72,7 @@
 - 第 44 條: article/44.md
 - 第 45 條: article/45.md
 - 第 46 條: article/46.md
+- 第 46-1 條: article/46-1.md
 - 第 47 條: article/47.md
 - 第 48 條: article/48.md
 - 第 48-1 條: article/48-1.md
