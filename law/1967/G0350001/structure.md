@@ -1,5 +1,5 @@
 關稅法
-中華民國107年5月9日公布（修正）
+中華民國111年5月11日公布（修正）
 
 # 第一章 總則
 - 第 1 條: article/1.md
@@ -32,6 +32,7 @@
 - 第 24 條: article/24.md
 - 第 25 條: article/25.md
 - 第 26 條: article/26.md
+- 第 26-1 條: article/26-1.md
 - 第 27 條: article/27.md
 - 第 28 條: article/28.md
 - 第 28-1 條: article/28-1.md
@@ -100,9 +101,11 @@
 - 第 82 條: article/82.md
 - 第 83 條: article/83.md
 - 第 83-1 條: article/83-1.md
+- 第 83-2 條: article/83-2.md
 - 第 84 條: article/84.md
 - 第 85 條: article/85.md
 - 第 86 條: article/86.md
+- 第 86-1 條: article/86-1.md
 - 第 87 條: article/87.md
 - 第 87-1 條: article/87-1.md
 - 第 88 條: article/88.md
