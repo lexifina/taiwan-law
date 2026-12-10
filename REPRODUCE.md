@@ -143,5 +143,5 @@ Tools: Python 3.12 (standard library only), git 2.x (`git fast-import`), curl 8.
 ```
 
 ## AI
-Built by Claude Code with Claude Opus 5.5 (`claude-opus-5-5`), which wrote the builder, checks and documentation.
+Built by an AI model, which wrote the builder, checks and documentation.
 No AI wrote or edited legal text, and no model runs at build time: the text is copied from the pages by code.
