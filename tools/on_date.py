@@ -74,7 +74,14 @@ def main() -> None:
     if len(sys.argv) > 3:
         target = f'{target}/article/{sys.argv[3].removesuffix(".md")}.md'
     target, law, old = resolve(target, folders())
-    h, earliest = commit_on(day, target, old)
+    if target.endswith('.md') and target.startswith(law + '/'):
+        # the act's version on that day, found by its folder: a file a past version left as it is today is not
+        # touched by the commits appended for that version, so the file's own log would miss it
+        rest = target[len(law) + 1:]
+        old_law = old[:-len(rest) - 1] if old != target and old.endswith('/' + rest) else law
+        h, earliest = commit_on(day, law, old_law)
+    else:
+        h, earliest = commit_on(day, target, old)
     if not h:
         if earliest:
             sys.exit(f'{target}: no version on or before {day}; the record starts at {earliest} '
