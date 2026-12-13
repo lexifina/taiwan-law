@@ -11,7 +11,7 @@ The law of Taiwan (the Republic of China) as a git history: one file per article
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is Taiwan's national law, which global-law reads at `taiwan/national/acts/`.
 
-**What is in it now:** 7,398 acts: the Constitution, its Additional Articles and 5 other texts filed with them, 1,005 laws (法律) and 6,386 regulations (命令). 505 of the laws have every version the Legislative Yuan's 立法院法律系統 shows, 3,892 versions back to 1928; every other act has one text, its current text from the Ministry of Justice's 全國法規資料庫. [`ACTS.md`](ACTS.md) lists the acts taken from 全國法規資料庫, under their folder names before the layout move; [`data/paths.json`](data/paths.json) maps each of those names to its folder.
+**What is in it now:** 7,398 acts: the Constitution, its Additional Articles and 5 other texts filed with them, 1,005 laws (法律) and 6,386 regulations (命令). 513 of the laws have every version the Legislative Yuan's 立法院法律系統 shows, 4,038 versions back to 1928; so do the Additional Articles of the Constitution (1991 to 2005, with the 1999 revision void from 24 March 2000 under Interpretation No. 499) and the Temporary Provisions of 1948 (動員戡亂時期臨時條款, abolished on 1 May 1991, in the history only); one regulation (`regulation/2019/J0040062/`) has its three versions from the Ministry of Finance's 財政部主管法規共用系統; every other act has one text, its current text from the Ministry of Justice's 全國法規資料庫. [`ACTS.md`](ACTS.md) lists the acts taken from 全國法規資料庫, under their folder names before the layout move; [`data/paths.json`](data/paths.json) maps each of those names to its folder.
 
 Each act is in `<kind>/<year>/<code>/` (`constitution`, `law` or `regulation`; the year of its first promulgation or issue; the database's code, or `ly<number>` for a law only the Legislative Yuan lists), with one file per article in `article/` and `structure.md` for the order and headings (`law/1984/N0030001/` is the 勞動基準法, the Labor Standards Act; the Constitution is [`constitution/1947/A0000001/`](constitution/1947/A0000001/)).
 
@@ -53,7 +53,7 @@ Each law commit's author date is noon, Asia/Taipei, on the day the version took 
 
 - for a version from 立法院法律系統, the commencement day (施行) the record states; where it states none, the third day counted from promulgation (中央法規標準法 §13). Articles an amendment leaves to commence later are carried from the version's own day, and the commit message quotes the record's dates;
 - for a current text from 全國法規資料庫, which gives no commencement day, the third day counted from the page's 修正日期 or 公布日期; the first five laws (the Constitution, its Additional Articles, the Criminal Code and the codes of civil and criminal procedure) are dated by that page date itself, so the Constitution's day is its promulgation, 1 January 1947, not 25 December 1947, when it took effect;
-- past versions were appended after the earlier history, so commit dates are the day of appending, and git cannot store dates before 1970 (611 commits carry 1970-01-01 as author date, with the real day in `In-force:`). Ask for a date with `tools/on_date.py`, not `git log --before`.
+- past versions were appended after the earlier history, so commit dates are the day of appending, and git cannot store dates before 1970 (638 commits carry 1970-01-01 as author date, with the real day in `In-force:`). Ask for a date with `tools/on_date.py`, not `git log --before`.
 
 A version from 立法院法律系統 is credited to the act that made it, as the record names it (`勞動基準法修正 (2016-12-21)`: the law, the action and its promulgation day), at an address that cannot exist. A current text from 全國法規資料庫 is credited to the publisher, `全國法規資料庫 (law.moj.gov.tw)`, as the page does not name the amending act; the first five laws are credited to the law itself (`中華民國刑法 (C0000001)`).
 
@@ -67,8 +67,8 @@ A version from 立法院法律系統 is credited to the act that made it, as the
 
 ## What it does not show
 
-- **Past versions of most acts.** 6,893 acts have one text: the constitutional texts, every regulation (立法院法律系統 holds laws only) and the other laws, whose past versions have not been added yet.
-- **Repealed acts.** Acts either source lists as repealed (廢止) were left out.
+- **Past versions of most acts.** 6,883 acts have one text: the constitutional texts other than the Additional Articles, every regulation but one (立法院法律系統 holds laws only) and the other laws, whose past versions have not been added yet.
+- **Repealed acts.** Acts either source lists as repealed (廢止) were left out, except the Temporary Provisions (`constitution/1948/A0000005/`), whose versions from 1948 to 1972 and abolition in 1991 are in the history and not in today's tree.
 - **The Civil Code from 全國法規資料庫.** Its page holds articles not yet in force, so it was left out; the Code is here as the five books 立法院法律系統 lists (`law/1929/ly04507/` 總則 to `law/1930/ly04515/` 繼承), dated by the rules above, so the amendment of art. 1223 promulgated on 17 August 2026, which takes effect six months later, shows from 19 August 2026.
 - **Attachments**, such as the table of Criminal Code art. 185-3, are not copied; `structure.md` marks them `(本條文有附件)`.
 - **Local regulations, constitutional interpretations and judgments, and other case law** are not part of this record.
@@ -79,6 +79,7 @@ A version from 立法院法律系統 is credited to the act that made it, as the
 | --- | --- | --- | --- |
 | [全國法規資料庫](https://law.moj.gov.tw) (Ministry of Justice) | Official database of laws and regulations | no: the current text only (its history pages are closed to automated access by robots.txt) | The current text of every act here; Open Government Data License, version 1.0 |
 | [立法院法律系統](https://lis.ly.gov.tw) (Legislative Yuan) | The Legislative Yuan's record of laws and their amendments | yes, every version it shows | The text, passing, promulgation and commencement of each version, named in each commit's `Source:` trailer |
+| [財政部主管法規共用系統](https://law-out.mof.gov.tw) (Ministry of Finance) | The ministry's database of the laws and regulations it administers | yes, for `regulation/2019/J0040062/` | Historical versions of that regulation, which the ministry issues with the Ministry of Economic Affairs |
 
 ## Licence
 
