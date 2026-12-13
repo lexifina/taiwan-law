@@ -33,6 +33,11 @@ def folders() -> dict:
 def resolve(target: str, paths: dict) -> tuple[str, str, str]:
     """(path, law folder, earlier path) for a target named by its folder or by its earlier name."""
     parts = target.split('/')
+    if re.fullmatch(r'(constitution|law|regulation)/\d{4}/[A-Za-z0-9]+', '/'.join(parts[:3])):
+        # a folder of the new layout, read as it is (constitution/1991/A0000002 is not under 'constitution')
+        back = {v: k for k, v in paths.items()}
+        folder, rest = '/'.join(parts[:3]), '/'.join(parts[3:])
+        return target, folder, '/'.join(x for x in (back.get(folder, folder), rest) if x)
     for i in range(len(parts), 0, -1):
         head, rest = '/'.join(parts[:i]), '/'.join(parts[i:])
         if head in paths:
